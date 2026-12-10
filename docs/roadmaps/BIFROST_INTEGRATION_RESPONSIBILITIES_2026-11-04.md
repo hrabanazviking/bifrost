@@ -44,3 +44,24 @@ Connect the existing Mímir/Huginn/Muninn composite agent-memory bridge to Bifr�
 
 **Canonical authority:** The primary Bifröst Viewer roadmap above resolves conflicts; individual source code and verified deployed evidence establish what is actually implemented.
 
+
+## 2026-11-19: read-only bridge to the managed raw library and living visual lore
+
+This repository is a **separate composite agent-memory bridge**, not the authoritative Bifröst Viewer raw-document store. The owner's newer Bifröst requirements supersede any conflicting older architectural restrictions. The canonical documents are the [November 19 additive modernization roadmap](https://github.com/hrabanazviking/bifrost-viewer/blob/docs/second-brain-incremental-multimodal-gateway-2026-11-19/docs/roadmaps/SECOND_BRAIN_ADDITIVE_INCREMENTAL_MULTIMODAL_GATEWAY_2026-11-19.md) and the [managed folder / delta ingestion spec](https://github.com/hrabanazviking/bifrost-viewer/blob/docs/second-brain-incremental-multimodal-gateway-2026-11-19/docs/roadmaps/SECOND_BRAIN_MANAGED_RAW_LIBRARY_FOLDERS_2026-11-19.md).
+
+- Reuse authorized read-only Bifröst knowledge APIs for documents, folder category paths, source-instance locations, exhaustive image descriptions, visual lore and derived graph evidence. Do not ingest or maintain a duplicate representation of Bifröst's whole raw library.
+- Clients can discover categories and request context for the entire permitted second brain without configuring separate per-character folder restrictions.
+- When duplicate content occurs in multiple folders, retain all returned provenance and category associations; when a source moves, use the updated location from Bifröst without pretending the knowledge has changed.
+- Do not create a new canonical source writer, bypass Ingest, modify local source files, or promote image-generation output into approved visual lore without the owner's ingestion action.
+- Handle offline Bifröst server, revoked keys, stale source revisions, inaccessible media, URL expiry and incomplete multimodal extraction honestly. Do not send private source images to hosted services without owner-approved purpose.
+- Integration acceptance: same knowledge reachable through optional bridge; folder move changes location/context but not derived content; no redundant embeddings; original composite bridge functions unchanged with integration disabled.
+
+Status: add-on plan only, not proof of installed functionality. After canonical merge, point these links to the main-branch paths.
+
+## Owner's newer three-tier memory model (2026-11-19)
+
+Read [Bifröst Viewer's canonical three-tier specification](https://github.com/hrabanazviking/bifrost-viewer/blob/docs/second-brain-incremental-multimodal-gateway-2026-11-19/docs/roadmaps/SECOND_BRAIN_THREE_TIER_MEMORY_ARCHITECTURE_2026-11-19.md) before any new memory bridge adapter. Distinguish Bifröst Viewer's **unchangeable archived long-term knowledge** from its **current project/folder medium-term focus** and **ephemeral short-term session context**. The composite bridge's existing Raven activation/consolidation mechanisms are mutable auxiliary associations only; they may not modify or prune canonical archived long-term source versions. Use source IDs/version evidence through the authenticated read-only API and keep all character clients' source search permissions uniform, with conversation buffers isolated by session. Never persist raw short-term conversations or promote content to long-term without an explicitly owner-approved archival action. Corrections add immutable linked versions, not UPDATE of old facts; user file moves update mutable path ledger independently. The optional connector must not make an existing composite memory store a competing owner of canonical Bifröst evidence. Scope: documentation, not deployed integration.
+
+## Optional journaled archive branch views (2026-11-19)
+
+The independent composite bridge can optionally consume authenticated read-only [Bifröst branchable long-term memory views](https://github.com/hrabanazviking/bifrost-viewer/blob/docs/second-brain-incremental-multimodal-gateway-2026-11-19/docs/roadmaps/SECOND_BRAIN_GITLIKE_JOURNALED_ARCHIVE_2026-11-19.md) as source- and version-attributed evidence. It must never own or rewrite the Bifröst canonical archive, branch heads or append-only journal. Default clients use approved main; no per-character folder/collection permission setup. The bridge and Raven auxiliary memory associations remain independently usable without a Samverk server. For as-of searches include commit/source-version/graph-generation IDs and preserve corrections vs supersessions, never automatically promote transient content or unresolved branch claims. Historical views don't imply physical PostgreSQL PITR or filesystem rollback. Documentation only.
